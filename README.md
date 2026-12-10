@@ -5,6 +5,7 @@ Mempipe Sync brings Dropbox-style file sync to your Mempipe Spaces in Finder. Th
 ## Install
 
 ```sh
+brew trust --cask mempipe/tap/mempipe-sync
 brew install --cask mempipe/tap/mempipe-sync
 ```
 
