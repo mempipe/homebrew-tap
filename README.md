@@ -1,6 +1,6 @@
 # Mempipe Homebrew tap
 
-Mempipe Sync brings Dropbox-style file sync to your Mempipe Spaces in Finder. The [macOS beta](https://github.com/mempipe/mempipe-sync/releases/tag/macos-v0.2.1) is available for Apple silicon. Windows is coming soon.
+Mempipe Sync brings Dropbox-style file sync to your Mempipe Spaces in Finder. The [macOS beta](https://github.com/mempipe/mempipe-sync/releases/tag/macos-v0.2.2) is available for Apple silicon. Windows is coming soon.
 
 ## Install
 
@@ -9,7 +9,7 @@ brew trust --cask mempipe/tap/mempipe-sync
 brew install --cask mempipe/tap/mempipe-sync
 ```
 
-Open Mempipe Sync from Applications, sign in, and choose a Space to see it in Finder. The cask targets Apple silicon Macs running macOS Ventura or later.
+Open MPSync from Applications, sign in, and choose a Space to see it in Finder. The cask targets Apple silicon Macs running macOS Ventura or later.
 
 ## Publish a release
 
