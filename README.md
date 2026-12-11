@@ -17,9 +17,9 @@ Open Mempipe Sync from Applications, sign in, and choose a Space to see it in Fi
 2. Set `version` to the app’s release version. From the directory containing the stapled app, create the ZIP once. Record its SHA-256, attach it to a draft release, and publish after verifying the asset digest matches. The public downloads repository uses immutable releases.
 
    ```sh
-   version=0.2.1
+   version=$(/usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" MPSync.app/Contents/Info.plist)
    archive="Mempipe-Sync-${version}-arm64.zip"
-   ditto -c -k --keepParent "Mempipe Sync.app" "$archive"
+   ditto -c -k --keepParent "MPSync.app" "$archive"
    shasum -a 256 "$archive"
    gh release create "macos-v$version" --draft "$archive" --repo mempipe/mempipe-sync --title "Mempipe Sync $version" --generate-notes
    gh release view "macos-v$version" --repo mempipe/mempipe-sync --json assets --jq '.assets[].digest'
@@ -42,4 +42,4 @@ Open Mempipe Sync from Applications, sign in, and choose a Space to see it in Fi
    )
    ```
 
-4. Commit and push `Casks/mempipe-sync.rb`. On a second Mac, install the cask, open the app, enable the Finder extension if prompted, and sync a Space.
+4. Commit and push `Casks/mempipe-sync.rb`. On a second Mac, upgrade from 0.2.1 and confirm Applications contains one MPSync.app. Open the app, enable the Finder extension if prompted, and sync a Space.
