@@ -1,6 +1,6 @@
 cask "mempipe-sync" do
-  version "0.2.1"
-  sha256 "874370b75717331846fbc3794e352b60392dd768b8f506b2623b0186ad6b548f"
+  version "0.2.2"
+  sha256 "de07aff430965a16d95dcc1eba45a095d0566b28764d8a7eae66312633239a3a"
 
   url "https://github.com/mempipe/mempipe-sync/releases/download/macos-v#{version}/Mempipe-Sync-#{version}-arm64.zip"
   name "Mempipe Sync"
@@ -10,5 +10,5 @@ cask "mempipe-sync" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  app "Mempipe Sync.app"
+  app "MPSync.app"
 end

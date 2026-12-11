@@ -10,5 +10,5 @@ cask "mempipe-sync" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  app "Mempipe Sync.app"
+  app "MPSync.app"
 end
