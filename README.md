@@ -1,6 +1,6 @@
 # Mempipe Homebrew tap
 
-Mempipe Drive brings your Mempipe Spaces into Finder with Dropbox-style sync. The [macOS beta](https://github.com/mempipe/mempipe-drive/releases/tag/macos-v0.2.3) is available for Apple silicon. Windows is coming soon.
+Mempipe Drive brings your Mempipe Spaces into Finder with Dropbox-style sync. The [macOS beta](https://github.com/mempipe/mempipe-drive/releases/tag/macos-v0.2.4) is available for Apple silicon. Windows is coming soon.
 
 ## Install
 
